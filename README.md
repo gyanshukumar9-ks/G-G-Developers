@@ -1,30 +1,59 @@
-# Life as the Main Character of the World — Rooftop Edition
+# 🧟 Life as the Main Character of the World — Rooftop Edition
 
-Developed by **G-G Developers**
+> **A 3D Zombie Survival-Horror, Driving & Open-World Action Game in the Browser**  
+> Built with **[Three.js](https://threejs.org/)** by **G-G Developers**
 
-A 3D stickman adventure and open-world sandbox game built for the browser using **Three.js**, set across **Skyline City**. Follow a story-driven zombie-mystery campaign or jump straight into a free-roaming sandbox with vehicles, rooftop parkour, missions, and customization.
+Step into **Skyline City** as **Kakerot**, where a quiet night of stargazing with a telescope turns into a full-blown **zombie outbreak**. Survive eerie streets, outrun relentless **zombie hordes**, make high-stakes story choices, or switch into **Freestyle Mode** to tear through stunts, rooftops, and city chaos.
 
-## Game Modes
+---
 
-### 1. The Campaign (Story Mode)
-- **Voiced Rooftop Prologue:** Opens with an animated rooftop telescope sequence and narration.
-- **Interactive Story & Choices:** Features dialogue scenes, character portraits, keypad & elevator choices, driving sequences, and intense green zombie encounters.
-- **Dynamic Audio & Saves:** Situational soundtrack that adapts to scenes, plus chapter-based save checkpoints.
+## ✨ What Makes It Stand Out
 
-### 2. Freestyle Open World (Skyline City)
-- **Vehicles & Driving:** Explore and drive multiple vehicle types around the city—including cars and motorbikes—with drift effects, vehicle damage, a repair garage, and an in-vehicle radio.
-- **Helicopter & Parachute:** Fly a helicopter with lift/descent controls and bail out mid-air to glide down with a parachute.
-- **Missions, Progression & Customization:** Take on repeatable side jobs (such as VIP pickups, deliveries, sky rings, and bounties), earn XP and coins, build combo multipliers, unlock outfits/weapons, and switch day/sunset/night looks and weather.
-- **Photo Mode:** Pause the action, move the camera freely, apply filters, and save PNG snapshots.
+* **🧟 Terrifying Zombie Encounters & Hordes:** Face creepy undead crowds, roadside threats, high-speed **zombie horde** pursuits, and intense survival moments with dynamic camera framing and tension cues.
+* **🚗 High-Speed Driving, Bikes & Stunts:** Drive across wide city roads and highways, pull off 180° escape turns, ride alongside Warlord's bike, or hit ramps, stunt rings, and rooftops in Freestyle.
+* **🎭 Story Choices & Multiple Endings:** Experience a voiced rooftop prologue, investigate mysteries around the city, decide between **leaving through Skyline City Gate** or **staying to uncover the truth** at the Northside house and Big Hole, and pick up where you left off with save/continue support.
+* **🏙️ Freestyle Open World:** Roam Skyline City freely with vehicles, a helicopter and parachute, rooftop parkour, time trials, customization, photo mode, and action-packed gear.
 
-## Controls Overview
-- **Move / Steer:** `WASD` or Arrow Keys (plus on-screen touch controls on mobile/tablet)
-- **Sprint / Descend (Heli):** `Shift`
-- **Jump / Lift Up (Heli):** `Space`
-- **Interact / Enter-Exit Vehicle:** `E`
-- **Camera / Radio:** `C` (camera view), `R` (car radio)
-- **Map & Pause:** City map button/key and Pause menu
+---
 
-## Play & Project Structure
-- **Playable Entry:** `index.html` (standalone browser build)
-- **Repository:** `gyanshukumar9-ks/G-G-Developers`
+## 🎮 Game Modes
+
+### 1. Campaign Mode (Story & Survival)
+* **Voiced Rooftop Prologue:** Starts with a night telescope sequence, a mysterious sighting in the sky, and a routine that quickly spirals into survival.
+* **Outbreak & Squad Escapes:** Team up with **Kokoro**, **Kuku**, **Warlord**, and **Rajo** as you navigate empty streets, escape zombie hordes, and survive tense encounters.
+* **Crucial Decisions & Climax:** Choose your path in the morning, push toward **Skyline City Gate** or head into high-danger locations like the **Northside house** and the **Big Hole**.
+* **Save & Continue:** Save progress and resume smoothly from your latest checkpoint.
+
+### 2. Freestyle Mode (Skyline City Sandbox)
+* **Vehicles & Helicopters:** Drive cars and motorbikes with drift, boost, damage, repair packs, and radio—or take to the skies in a helicopter and parachute down.
+* **Rooftop Runs & Stunt Action:** Chain rooftop jumps and stunt park runs, earn coins and XP, customize your look, and switch visual moods or time of day.
+* **Weapons & Chaos Tools:** Experiment with special Freestyle tools and weapons—including **Sky-Lift** anti-gravity launches and zombie-outbreak action.
+
+---
+
+## 🕹️ Controls
+
+| Action | Laptop / Desktop | Phone / Tablet |
+| :--- | :--- | :--- |
+| **Move / Steer** | `WASD` or `Arrow Keys` | On-screen Joystick / Steering / Pedals |
+| **Sprint / Boost** | `Shift` | Sprint / Boost Button |
+| **Jump** | `Space` | Jump Button |
+| **Interact / Enter / Exit** | `E` | Context Action Button |
+| **Emotes** | `G` | Emotes Button |
+| **City Map** | `M` | Mini-Map Tap |
+| **Camera Look / Zoom** | Drag Mouse / Scroll Wheel | Touch Drag / Pinch |
+| **Pause** | `Esc` | Pause Button |
+
+---
+
+## 🛠️ Tech Stack
+
+* **3D Engine:** [Three.js](https://threejs.org/)
+* **Frontend:** HTML5, CSS3, Vanilla JavaScript
+* **Audio:** Procedural Web Audio sound effects & dynamic music
+
+---
+
+## 📌 Developer
+
+Created by **G-G Developers** (`gyanshukumar9-ks`).
